@@ -1,3 +1,5 @@
+There are two ways
+===================
 Simple
 -----------
 ```c#
