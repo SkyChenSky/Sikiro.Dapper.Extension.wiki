@@ -16,7 +16,7 @@ PAGELIST
 --------
 ```c#
 con.QuerySet<SysUser>().Where(a => a.Email == "287245177@qq.com")
-                 .OrderBy(a => a.CreateDatetime)
+                 .TOP(2)
                  .Select(a => new SysUser { Email = a.Email, CreateDatetime = a.CreateDatetime, SysUserid = a.SysUserid })
                  .PageList(1, 10);
 ```
